@@ -26,6 +26,7 @@ jobs:
         run: |
           mkdir -p _site
           unzip -o husain-digital-services.zip -d _site
+          cp sitemap.xml robots.txt _site/
           ls -la _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
